@@ -1,0 +1,257 @@
+
+/* =====================================
+   MAIN CONTAINER
+===================================== */
+
+.product-form-container {
+    width: 100%;
+    padding: 25px 15px;
+}
+
+/* =====================================
+   FORM WRAPPER
+===================================== */
+
+.product-form-wrapper {
+    width: 75%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* =====================================
+   PRODUCT FORM CARD
+===================================== */
+
+.product-form-card {
+    background: #ffffff;
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* =====================================
+   CARD HEADER
+===================================== */
+
+.product-form-header {
+    background: #0dcaf0;
+    color: white;
+
+    text-align: center;
+    padding: 15px 20px;
+}
+
+.product-form-header h5 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* =====================================
+   CARD BODY
+===================================== */
+
+.product-form-body {
+    padding: 30px;
+}
+
+/* =====================================
+   FORM ROW
+===================================== */
+
+.product-form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+/* =====================================
+   FORM LABEL
+===================================== */
+
+.product-form-row label {
+    width: 25%;
+    padding-right: 15px;
+
+    color: #6c757d;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* =====================================
+   INPUT WRAPPER
+===================================== */
+
+.product-input-wrapper {
+    width: 75%;
+}
+
+/* =====================================
+   INPUT FIELDS
+===================================== */
+
+.product-input {
+    display: block;
+    width: 75%;
+
+    padding: 12px 14px;
+
+    font-size: 14px;
+    color: #212529;
+
+    background: white;
+
+    border: 1px solid #cfa2a2;
+    border-radius: 6px;
+
+    outline: none;
+
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.product-input::placeholder {
+    color: #adb5bd;
+}
+
+.product-input:focus {
+    border-color: #86b7fe;
+
+    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.15);
+}
+
+/* =====================================
+   BUTTON CONTAINER
+===================================== */
+
+.product-form-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* =====================================
+   SAVE / UPDATE BUTTON
+===================================== */
+
+.save-product-btn {
+    background: #198754;
+    color: white;
+
+    padding: 11px 25px;
+
+    border: 1px solid #198754;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.save-product-btn:hover {
+    background: #157347;
+    border-color: #146c43;
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   CANCEL BUTTON
+===================================== */
+
+.cancel-product-btn {
+    background: transparent;
+    color: #dc3545;
+
+    padding: 11px 25px;
+
+    border: 1px solid #dc3545;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.cancel-product-btn:hover {
+    background: #dc3545;
+    color: white;
+}
+
+/* =====================================
+   CARD FOOTER
+===================================== */
+
+.product-form-footer {
+    background: #f8f9fa;
+
+    text-align: center;
+
+    padding: 15px;
+
+    color: #6c757d;
+
+    border-top: 1px solid #dee2e6;
+}
+
+.product-form-footer small {
+    font-size: 13px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 576px) {
+
+    .product-form-container {
+        padding: 15px 10px;
+    }
+
+    .product-form-body {
+        padding: 20px 15px;
+    }
+
+    .product-form-header h5 {
+        font-size: 18px;
+    }
+
+    /* Stack labels and inputs on mobile */
+    .product-form-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        margin-bottom: 18px;
+    }
+
+    .product-form-row label {
+        width: 100%;
+        padding-right: 0;
+    }
+
+    .product-input-wrapper {
+        width: 100%;
+    }
+
+    .product-form-buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .save-product-btn,
+    .cancel-product-btn {
+        width: 100%;
+    }
+
+}

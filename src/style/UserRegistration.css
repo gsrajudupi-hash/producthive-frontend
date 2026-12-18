@@ -1,0 +1,151 @@
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: calc(100vh - 70px);
+  background: #f1f5f9;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 850px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 24px;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Form heading and messages span both columns */
+.auth-card h2,
+.auth-card .success,
+.auth-card .error,
+.auth-card button,
+.auth-card > p {
+  grid-column: 1 / -1;
+}
+
+.auth-card h2 {
+  margin: 0 0 8px;
+  color: #1e293b;
+  font-size: 26px;
+  text-align: center;
+}
+
+.auth-card input {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.auth-card input::placeholder {
+  color: #94a3b8;
+}
+
+.auth-card input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Date of birth label */
+.auth-card label[for="dob"] {
+  align-self: end;
+  margin-bottom: -12px;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Submit button */
+.auth-card button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.auth-card button:hover {
+  background: #1d4ed8;
+}
+
+.auth-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Login link */
+.auth-card > p {
+  margin: 0;
+  color: #64748b;
+  text-align: center;
+  font-size: 14px;
+}
+
+.auth-card a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-card a:hover {
+  text-decoration: underline;
+}
+
+/* Success and error messages */
+.auth-card .success,
+.auth-card .error {
+  margin: 0;
+  padding: 11px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.auth-card .success {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.auth-card .error {
+  color: #991b1b;
+  background: #fee2e2;
+}
+
+/* Responsive: tablet and mobile */
+@media (max-width: 600px) {
+  .auth-container {
+    padding: 24px 14px;
+    align-items: flex-start;
+  }
+
+  .auth-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 24px 18px;
+  }
+
+  .auth-card h2 {
+    font-size: 22px;
+  }
+
+  .auth-card label[for="dob"] {
+    margin-bottom: -10px;
+  }
+}

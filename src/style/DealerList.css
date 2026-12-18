@@ -1,0 +1,435 @@
+
+/* =========================================
+   DEALER PAGE CONTAINER
+========================================= */
+
+.dealer-page-container {
+  min-height: 100vh;
+  width: 100%;
+  padding: 35px 30px;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc, #e0f2fe);
+  font-family: "Segoe UI", Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.dealer-page-header {
+  margin-bottom: 28px;
+  padding: 25px 30px;
+  border-radius: 15px;
+  background: linear-gradient(120deg, #312e81, #4f46e5, #6366f1);
+  color: #ffffff;
+  box-shadow: 0 10px 25px rgba(79, 70, 229, 0.20);
+  position: relative;
+  overflow: hidden;
+}
+
+.dealer-page-header::after {
+  content: "";
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  border: 25px solid rgba(255, 255, 255, 0.10);
+  border-radius: 50%;
+  right: -50px;
+  top: -115px;
+}
+
+.dealer-page-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: 0 0 8px;
+  font-size: 27px;
+  font-weight: 750;
+  letter-spacing: 0.3px;
+  position: relative;
+  z-index: 1;
+}
+
+.dealer-page-header h2 svg {
+  font-size: 25px;
+}
+
+.dealer-page-header p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.80);
+  font-size: 14px;
+  letter-spacing: 0.3px;
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================
+   DEALER INFORMATION CARD
+========================================= */
+
+.dealer-card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.09);
+  transition: box-shadow 0.3s ease;
+}
+
+.dealer-card:hover {
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.13);
+}
+
+/* =========================================
+   CARD HEADER
+========================================= */
+
+.dealer-card-header {
+  min-height: 72px;
+  padding: 18px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  background: #ffffff;
+  border-bottom: 1px solid #e9edf3;
+}
+
+.dealer-card-header h5 {
+  margin: 0;
+  color: #1e293b;
+  font-size: 18px;
+  font-weight: 750;
+  letter-spacing: 0.2px;
+}
+
+/* Dealer Count */
+
+.dealer-count-badge {
+  padding: 8px 17px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #4338ca, #6366f1);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.20);
+}
+
+/* =========================================
+   CARD BODY
+========================================= */
+
+.dealer-card-body {
+  width: 100%;
+  background: #ffffff;
+}
+
+.dealer-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* =========================================
+   DEALER TABLE
+========================================= */
+
+.dealer-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+}
+
+/* Table Header */
+
+.dealer-table thead {
+  background: linear-gradient(120deg, #e0e7ff, #eef2ff);
+}
+
+.dealer-table thead th {
+  padding: 17px 16px;
+  color: #3730a3;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.65px;
+  white-space: nowrap;
+  border-bottom: 1px solid #dbe2f0;
+}
+
+/* Table Body */
+
+.dealer-table tbody td {
+  padding: 17px 16px;
+  color: #475569;
+  font-size: 13px;
+  border-bottom: 1px solid #edf0f5;
+  vertical-align: middle;
+}
+
+/* Alternating Rows */
+
+.dealer-table tbody tr:nth-child(even) {
+  background: #fafbff;
+}
+
+/* Row Hover */
+
+.dealer-table tbody tr:not(:has(.dealer-empty-state)):hover {
+  background: #f0f5ff;
+  transition: background 0.2s ease;
+}
+
+.dealer-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* =========================================
+   DEALER ID
+========================================= */
+
+.dealer-id-badge {
+  display: inline-block;
+  padding: 6px 11px;
+  color: #4338ca;
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+/* =========================================
+   DEALER NAME
+========================================= */
+
+.dealer-name {
+  color: #1e293b !important;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+/* =========================================
+   TELEPHONE
+========================================= */
+
+.dealer-phone {
+  color: #334155 !important;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.phone-icon {
+  color: #16a34a;
+  margin-right: 9px;
+  font-size: 12px;
+}
+
+/* =========================================
+   EMAIL
+========================================= */
+
+.dealer-email a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.dealer-email a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* =========================================
+   STREET
+========================================= */
+
+.dealer-street {
+  min-width: 130px;
+  max-width: 220px;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   CITY BADGE
+========================================= */
+
+.dealer-city-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  color: #0e7490;
+  background: #cffafe;
+  border: 1px solid #a5f3fc;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+/* =========================================
+   PINCODE
+========================================= */
+
+.dealer-pincode {
+  font-weight: 700;
+  color: #334155 !important;
+  white-space: nowrap;
+}
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.dealer-empty-state {
+  min-height: 270px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+.dealer-empty-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  border-radius: 50%;
+  background: #eef2ff;
+  color: #6366f1;
+  font-size: 27px;
+}
+
+.dealer-empty-state h6 {
+  margin: 0 0 8px;
+  color: #1e293b;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.dealer-empty-state p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* =========================================
+   CARD FOOTER
+========================================= */
+
+.dealer-card-footer {
+  padding: 17px 25px;
+  background: #f8fafc;
+  border-top: 1px solid #edf0f5;
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* =========================================
+   SCROLLBAR STYLING
+========================================= */
+
+.dealer-table-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.dealer-table-wrapper::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.dealer-table-wrapper::-webkit-scrollbar-thumb {
+  background: #c7d2fe;
+  border-radius: 10px;
+}
+
+.dealer-table-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #818cf8;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+  .dealer-page-container {
+    padding: 22px 15px;
+  }
+
+  .dealer-page-header {
+    padding: 22px;
+  }
+
+  .dealer-page-header h2 {
+    font-size: 23px;
+  }
+
+  .dealer-card-header {
+    padding: 16px 18px;
+  }
+
+  .dealer-table {
+    min-width: 1000px;
+  }
+
+  .dealer-card-footer {
+    padding: 15px 18px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+
+  .dealer-page-container {
+    padding: 18px 10px;
+  }
+
+  .dealer-page-header {
+    padding: 20px 16px;
+  }
+
+  .dealer-page-header h2 {
+    font-size: 20px;
+    gap: 9px;
+  }
+
+  .dealer-page-header h2 svg {
+    font-size: 19px;
+  }
+
+  .dealer-page-header p {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .dealer-card-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .dealer-card-header h5 {
+    font-size: 16px;
+  }
+
+  .dealer-count-badge {
+    padding: 7px 14px;
+  }
+
+  .dealer-table thead th {
+    padding: 14px 12px;
+  }
+
+  .dealer-table tbody td {
+    padding: 14px 12px;
+  }
+}
